@@ -1,4 +1,4 @@
-<p align="center"><picture><source media="(max-width: 767px)" srcset="imagens/capa-celular.svg"><img src="imagens/capa.svg" width="100%" alt="Bruno Reis, desenvolvedor full stack, Brasília DF. Construo os sistemas da Pontual Consignados: atendimento, campanhas, automações e painéis."></picture></p>
+<p align="center"><picture><source media="(max-width: 767px)" srcset="imagens/capa-processador-celular.svg"><img src="imagens/capa-processador.svg" width="100%" alt="Bruno Reis, desenvolvedor full stack, Brasília DF. Construo os sistemas da Pontual Consignados: atendimento, campanhas, automações e painéis."></picture></p>
 
 <h3><picture><source media="(max-width: 767px)" srcset="imagens/titulo-tecnologias-celular.svg"><img src="imagens/titulo-tecnologias.svg" width="100%" alt="Tecnologias"></picture></h3>
 
