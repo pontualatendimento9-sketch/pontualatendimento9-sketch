@@ -1,32 +1,97 @@
-<p align="center"><picture><source media="(max-width: 767px)" srcset="visual/capa-processador-celular.svg"><img src="visual/capa-processador.svg" width="100%" alt="Bruno Reis, desenvolvedor full stack, Brasília DF. Construo os sistemas da Pontual Consignados: atendimento, campanhas, automações e painéis."></picture></p>
+<picture>
+  <source media="(max-width: 767px)" srcset="imagens/capa-celular.svg">
+  <img src="imagens/capa.svg" width="100%" alt="Bruno Reis, desenvolvedor full stack. Desenvolvo sistemas web de atendimento, vendas e automação, do banco de dados à interface. Pontual Consignados, Brasília DF.">
+</picture>
 
-<h3><picture><source media="(max-width: 767px)" srcset="visual/titulo-tecnologias-celular.svg"><img src="visual/titulo-tecnologias.svg" width="100%" alt="Tecnologias"></picture></h3>
+## Sobre
 
-<p align="center">
-<img src="visual/tec-interface.svg" width="415" alt="Interface: Front-end e mobile. JavaScript, HTML5, CSS3, Flutter">
-<img src="visual/tec-motor.svg" width="415" alt="Motor: Back-end e dados. Node.js, Express, PostgreSQL, Redis">
-<img src="visual/tec-robos.svg" width="415" alt="Robôs: Automação. Python, Puppeteer, Apps Script, Sheets">
-<img src="visual/tec-pulso.svg" width="415" alt="Pulso: Tempo real e ferramentas. Socket.IO, Docker, Git, GitHub">
-</p>
+Sou desenvolvedor full stack na Pontual Consignados. Trabalho no sistema que reúne o atendimento, as campanhas e o acompanhamento de vendas da empresa, e cuido do banco de dados, da API, das filas, da interface e da operação em produção.
 
-<h3><picture><source media="(max-width: 767px)" srcset="visual/titulo-projetos-celular.svg"><img src="visual/titulo-projetos.svg" width="100%" alt="Projetos em destaque"></picture></h3>
+Os repositórios são privados. Por isso, esta página descreve os problemas que resolvi e as tecnologias usadas, sem expor dados de clientes nem regras internas.
 
-<p align="center"><picture><source media="(max-width: 767px)" srcset="visual/projeto-nucleo-celular.svg"><img src="visual/projeto-nucleo.svg" width="100%" alt="Núcleo, CRM Pontual. Reúne o atendimento e as vendas da empresa: bate-papo em tempo real, kanban, campanhas de WhatsApp e RCS, fluxos, agente de IA, controle de chips e relatórios. São mais de 20 telas. Node.js, PostgreSQL, Redis, Socket.IO"></picture></p>
+## Tecnologias
 
-<p align="center">
-<img src="visual/projeto-vetor.svg" width="415" alt="Vetor, Roteador de links para WhatsApp. Distribui os cliques das campanhas entre vários números, sincroniza a lista com o Google Sheets e mostra os resultados em um painel. Node.js, Express, PostgreSQL">
-<img src="visual/projeto-orbita.svg" width="415" alt="Órbita, Aplicativo do cliente. App para acompanhar propostas, simular crédito e falar com atendentes. Em desenvolvimento, com dados de demonstração. Flutter, Dart, Riverpod">
-</p>
+<picture>
+  <source media="(max-width: 767px)" srcset="imagens/tecnologias-celular.svg">
+  <img src="imagens/tecnologias.svg" width="100%" alt="Interface: JavaScript, HTML5, CSS3. Servidor: Node.js, Express, Socket.IO. Dados e filas: PostgreSQL, Redis. Automação: Puppeteer, Apps Script, Google Sheets. Infraestrutura: Docker, PM2, Git, GitHub.">
+</picture>
 
-<h3><picture><source media="(max-width: 767px)" srcset="visual/titulo-pessoais-celular.svg"><img src="visual/titulo-pessoais.svg" width="100%" alt="Projetos pessoais"></picture></h3>
+## Projetos em destaque
 
-<p align="center">
-<img src="visual/projeto-radar.svg" width="415" alt="Radar, Alerta de ofertas. Acompanhava promoções no Mercado Livre, Shopee, AliExpress, Amazon e em grupos do Telegram. Ao achar uma oferta, avisava com uma ligação no WhatsApp. Monitoramento, Avisos">
-<img src="visual/projeto-cofre.svg" width="415" alt="Cofre, Organização financeira. Lia as movimentações das contas bancárias por API e reunia tudo em um só lugar. API bancária, Finanças">
-</p>
+### CRM de atendimento e vendas
 
-<p align="center"><picture><source media="(max-width: 767px)" srcset="visual/projeto-sentinela-celular.svg"><img src="visual/projeto-sentinela.svg" width="100%" alt="Sentinela, Bloqueio de tela. Bloqueava o computador na minha ausência e só liberava com a minha senha, mesmo depois de desligar e ligar a máquina. Segurança, Desktop"></picture></p>
+**Problema:** conversas, funil de vendas e campanhas precisavam estar no mesmo lugar, com cada pessoa vendo apenas o que lhe cabe.
 
-<h3><picture><source media="(max-width: 767px)" srcset="visual/titulo-registro-celular.svg"><img src="visual/titulo-registro.svg" width="100%" alt="Registro de atividades"></picture></h3>
+**Solução:** sistema web com bate-papo em tempo real por WhatsApp e RCS, kanban, lembretes, relatórios e permissões por empresa, nível e pessoa. Hoje são 22 telas e 53 migrações de banco versionadas.
 
-<p align="center"><picture><source media="(max-width: 767px)" srcset="visual/registro-celular.svg"><img src="visual/registro.svg" width="100%" alt="Dezembro de 2026. Planilha ON/OFF dos chips: Integração entre o CRM e o Google Sheets para registrar quando cada chip conecta ou cai. Alerta e teste de chips: Aviso de queda e rotina de teste dos números usados no atendimento. Fila de não lidas: Organização das conversas que ainda esperam resposta no bate-papo."></picture></p>
+`Node.js` `Express` `PostgreSQL` `Redis` `Socket.IO`
+
+### Campanhas por RCS
+
+**Problema:** cada mensagem enviada é paga, então um contato repetido ou um número inválido vira custo.
+
+**Solução:** conferência da lista antes do envio, com filtro de números inválidos, repetidos, bloqueados ou contatados há pouco tempo. O envio é feito em lotes, pode ser interrompido e continua de onde parou depois de um reinício, sem repetir contatos.
+
+`Node.js` `PostgreSQL` `Redis` `API REST`
+
+### Monitoramento de números de WhatsApp
+
+**Problema:** um número podia aparecer como conectado e, mesmo assim, deixar de receber mensagens sem ninguém perceber.
+
+**Solução:** rotina que testa os números, tenta recuperar os que falham dentro de limites de segurança, alerta a equipe e gera uma planilha com os clientes que escreveram durante a falha. As regras têm testes automatizados, incluindo o fluxo de ponta a ponta.
+
+`Node.js` `PostgreSQL` `Redis` `Docker`
+
+## Outras entregas
+
+| Frente | O que entrega | Tecnologias |
+| --- | --- | --- |
+| Automação de atendimento | Editor visual de fluxos com mensagens, condições, esperas, consulta a APIs e geração de imagens | JavaScript, Node.js, Puppeteer |
+| Agentes de IA | Respostas automáticas com limite de custo e interrupção pelo atendente, além de transcrição de áudios | Node.js, API da OpenAI |
+| Integração entre sistemas | API autenticada, fila com novas tentativas e login único por código temporário | Express, BullMQ, Redis, JWT |
+| Roteador de links | Distribui os cliques das campanhas entre vários números, sincroniza a lista com uma planilha e mostra os resultados por campanha | Express, PostgreSQL, Google Sheets |
+
+## Resultados medidos
+
+| Melhoria | Antes | Depois |
+| --- | ---: | ---: |
+| Consulta de mensagens de uma conversa, com novo índice no banco | 471 ms | 2,6 ms |
+| Atualização da lista de 200 conversas a cada mensagem recebida | 80 ms | 10 ms |
+| Leituras do PostgreSQL atendidas pela memória | 46% | 99,7% |
+
+## Registro de atividades
+
+### Dezembro de 2026
+
+- **Status de conexão em planilha.** O Google Sheets passou a mostrar sozinho quais números estão conectados, o que antes era preenchido à mão.<br>`Node.js` `Apps Script`
+- **Fila de conversas não lidas.** A lista passou a mostrar primeiro quem está esperando resposta há mais tempo.<br>`PostgreSQL` `JavaScript`
+- **Ambiente de treinamento.** Empresa com dados fictícios para treinar a equipe sem tocar em dados reais.<br>`Node.js` `PostgreSQL`
+
+<details>
+<summary><b>Meses anteriores</b></summary>
+
+### Novembro de 2026
+
+- **Monitoramento de números.** Testes periódicos, recuperação automática, alertas e relatório em planilha.<br>`Node.js` `Redis` `Docker`
+- **Avisos por cliente.** Notificação do Windows e lista dos clientes que cada atendente escolhe acompanhar.<br>`JavaScript` `Socket.IO`
+- **Fontes de dados por empresa.** Cada empresa conecta as próprias bases e define em quais telas elas são usadas.<br>`Node.js` `PostgreSQL`
+
+### Outubro de 2026
+
+- **Reorganização do backend.** Código separado em módulos e alterações de banco controladas por migrações versionadas.<br>`Node.js` `PostgreSQL`
+- **Controle de acesso.** Permissões por tela, com padrão por nível e exceções por pessoa.<br>`Express` `JWT`
+
+### Setembro de 2026
+
+- **Atendimento por RCS.** Novo canal integrado ao bate-papo, às automações e às campanhas.<br>`Node.js` `API REST`
+- **Desempenho do bate-papo.** A lista passou a redesenhar somente a conversa que mudou.<br>`JavaScript`
+- **Versão para celular.** Adaptação de 13 páginas para telas pequenas e uso por toque.<br>`CSS3` `JavaScript`
+
+### Agosto de 2026
+
+- **Revisão de segurança.** Reforço da autenticação e da validação de entradas, com proteção contra XSS, SSRF e acesso indevido a arquivos.<br>`Node.js` `Express`
+- **Redução de carga.** Corte de 92% do tráfego desnecessário entre os serviços e cache de status em tempo real.<br>`Redis` `Docker`
+- **Login único.** Acesso ao CRM a partir de outro sistema interno, com código de uso único que expira em 90 segundos.<br>`Redis` `JWT`
+- **Editor de imagens no bate-papo.** Desenho, recorte, rotação e desfoque de dados antes do envio, sem biblioteca externa.<br>`JavaScript` `Canvas`
+
+</details>
