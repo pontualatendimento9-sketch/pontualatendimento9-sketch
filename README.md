@@ -1,97 +1,54 @@
-<picture>
-  <source media="(max-width: 767px)" srcset="imagens/capa-celular.svg">
-  <img src="imagens/capa.svg" width="100%" alt="Bruno Reis, desenvolvedor full stack. Desenvolvo sistemas web de atendimento, vendas e automação, do banco de dados à interface. Pontual Consignados, Brasília DF.">
-</picture>
+<p align="center"><picture><source media="(max-width: 767px)" srcset="painel/capa-processador-celular.svg"><img src="painel/capa-processador.svg" width="100%" alt="Bruno Reis, desenvolvedor full stack, Brasília DF. Desenvolvo sistemas web de atendimento, vendas e automação, do banco de dados à interface."></picture></p>
 
-## Sobre
+<h3><picture><source media="(max-width: 767px)" srcset="painel/titulo-sobre-celular.svg"><img src="painel/titulo-sobre.svg" width="100%" alt="Sobre"></picture></h3>
 
-Sou desenvolvedor full stack na Pontual Consignados. Trabalho no sistema que reúne o atendimento, as campanhas e o acompanhamento de vendas da empresa, e cuido do banco de dados, da API, das filas, da interface e da operação em produção.
+<p align="center"><picture><source media="(max-width: 767px)" srcset="painel/sobre-celular.svg"><img src="painel/sobre.svg" width="100%" alt="Sou desenvolvedor full stack na Pontual Consignados. Cuido do sistema de atendimento e vendas da empresa: banco de dados, API, filas, interface e operação em produção. Os repositórios são privados. Esta página mostra os problemas que resolvi e as tecnologias usadas, sem expor dados de clientes nem regras internas."></picture></p>
 
-Os repositórios são privados. Por isso, esta página descreve os problemas que resolvi e as tecnologias usadas, sem expor dados de clientes nem regras internas.
+<h3><picture><source media="(max-width: 767px)" srcset="painel/titulo-tecnologias-celular.svg"><img src="painel/titulo-tecnologias.svg" width="100%" alt="Tecnologias"></picture></h3>
 
-## Tecnologias
+<p align="center">
+<img src="painel/tec-interface.svg" width="415" alt="Interface: Telas e tempo real. JavaScript, HTML5, CSS3, Socket.IO">
+<img src="painel/tec-servidor.svg" width="415" alt="Servidor: API e dados. Node.js, Express, PostgreSQL, Redis">
+<img src="painel/tec-automacao.svg" width="415" alt="Automação: Integrações e IA. Puppeteer, Apps Script, Sheets, OpenAI">
+<img src="painel/tec-infra.svg" width="415" alt="Infraestrutura: Operação. Docker, PM2, Git, GitHub">
+</p>
 
-<picture>
-  <source media="(max-width: 767px)" srcset="imagens/tecnologias-celular.svg">
-  <img src="imagens/tecnologias.svg" width="100%" alt="Interface: JavaScript, HTML5, CSS3. Servidor: Node.js, Express, Socket.IO. Dados e filas: PostgreSQL, Redis. Automação: Puppeteer, Apps Script, Google Sheets. Infraestrutura: Docker, PM2, Git, GitHub.">
-</picture>
+<h3><picture><source media="(max-width: 767px)" srcset="painel/titulo-projetos-celular.svg"><img src="painel/titulo-projetos.svg" width="100%" alt="Projetos em destaque"></picture></h3>
 
-## Projetos em destaque
+<p align="center"><picture><source media="(max-width: 767px)" srcset="painel/projeto-crm-celular.svg"><img src="painel/projeto-crm.svg" width="100%" alt="CRM Pontual, Atendimento e vendas. Reúne em um só sistema as conversas de WhatsApp e RCS, o funil de vendas, as campanhas e os relatórios, com permissões por empresa, nível e pessoa. São 22 telas e 53 migrações de banco versionadas. Node.js, PostgreSQL, Redis, Socket.IO"></picture></p>
 
-### CRM de atendimento e vendas
+<p align="center">
+<img src="painel/projeto-campanhas.svg" width="415" alt="Campanhas RCS, Conferência e envio em lotes. Como cada mensagem é paga, a lista é conferida antes: números inválidos, repetidos e bloqueados saem. Se o servidor reinicia, o envio continua sem repetir contatos. Node.js, PostgreSQL, Redis">
+<img src="painel/projeto-monitoramento.svg" width="415" alt="Monitoramento, Números de WhatsApp. Encontra números que parecem conectados, mas pararam de receber mensagens. Testa, tenta recuperar, alerta a equipe e lista quem escreveu durante a falha. Node.js, PostgreSQL, Docker">
+</p>
 
-**Problema:** conversas, funil de vendas e campanhas precisavam estar no mesmo lugar, com cada pessoa vendo apenas o que lhe cabe.
+<h3><picture><source media="(max-width: 767px)" srcset="painel/titulo-entregas-celular.svg"><img src="painel/titulo-entregas.svg" width="100%" alt="Outras entregas"></picture></h3>
 
-**Solução:** sistema web com bate-papo em tempo real por WhatsApp e RCS, kanban, lembretes, relatórios e permissões por empresa, nível e pessoa. Hoje são 22 telas e 53 migrações de banco versionadas.
+<p align="center">
+<img src="painel/entrega-automacao.svg" width="415" alt="Automação, Editor visual de fluxos. Monta o atendimento automático com mensagens, condições, esperas, consulta a APIs e geração de imagens. JavaScript, Node.js, Puppeteer">
+<img src="painel/entrega-agentes.svg" width="415" alt="Agentes de IA, Atendimento assistido. Respondem clientes com limite de custo e param quando um atendente assume. Também transcrevem áudios. Node.js, OpenAI, Redis">
+<img src="painel/entrega-integracoes.svg" width="415" alt="Integrações, API, filas e login único. Conectam o CRM a outros sistemas com API autenticada, fila com novas tentativas e código de acesso temporário. Express, BullMQ, JWT">
+<img src="painel/entrega-roteador.svg" width="415" alt="Roteador, Links para WhatsApp. Distribui os cliques das campanhas entre vários números, sincroniza a lista com o Google Sheets e mostra os resultados. Express, PostgreSQL, Sheets">
+</p>
 
-`Node.js` `Express` `PostgreSQL` `Redis` `Socket.IO`
+<h3><picture><source media="(max-width: 767px)" srcset="painel/titulo-resultados-celular.svg"><img src="painel/titulo-resultados.svg" width="100%" alt="Resultados medidos"></picture></h3>
 
-### Campanhas por RCS
+<p align="center"><picture><source media="(max-width: 767px)" srcset="painel/resultados-celular.svg"><img src="painel/resultados.svg" width="100%" alt="Consulta de mensagens: de 471 ms para 2,6 ms. Novo índice no banco. Lista de conversas: de 80 ms para 10 ms. Só redesenha o que mudou. Cache do PostgreSQL: de 46% para 99,7%. Leituras atendidas pela memória."></picture></p>
 
-**Problema:** cada mensagem enviada é paga, então um contato repetido ou um número inválido vira custo.
+<h3><picture><source media="(max-width: 767px)" srcset="painel/titulo-registro-celular.svg"><img src="painel/titulo-registro.svg" width="100%" alt="Registro de atividades"></picture></h3>
 
-**Solução:** conferência da lista antes do envio, com filtro de números inválidos, repetidos, bloqueados ou contatados há pouco tempo. O envio é feito em lotes, pode ser interrompido e continua de onde parou depois de um reinício, sem repetir contatos.
-
-`Node.js` `PostgreSQL` `Redis` `API REST`
-
-### Monitoramento de números de WhatsApp
-
-**Problema:** um número podia aparecer como conectado e, mesmo assim, deixar de receber mensagens sem ninguém perceber.
-
-**Solução:** rotina que testa os números, tenta recuperar os que falham dentro de limites de segurança, alerta a equipe e gera uma planilha com os clientes que escreveram durante a falha. As regras têm testes automatizados, incluindo o fluxo de ponta a ponta.
-
-`Node.js` `PostgreSQL` `Redis` `Docker`
-
-## Outras entregas
-
-| Frente | O que entrega | Tecnologias |
-| --- | --- | --- |
-| Automação de atendimento | Editor visual de fluxos com mensagens, condições, esperas, consulta a APIs e geração de imagens | JavaScript, Node.js, Puppeteer |
-| Agentes de IA | Respostas automáticas com limite de custo e interrupção pelo atendente, além de transcrição de áudios | Node.js, API da OpenAI |
-| Integração entre sistemas | API autenticada, fila com novas tentativas e login único por código temporário | Express, BullMQ, Redis, JWT |
-| Roteador de links | Distribui os cliques das campanhas entre vários números, sincroniza a lista com uma planilha e mostra os resultados por campanha | Express, PostgreSQL, Google Sheets |
-
-## Resultados medidos
-
-| Melhoria | Antes | Depois |
-| --- | ---: | ---: |
-| Consulta de mensagens de uma conversa, com novo índice no banco | 471 ms | 2,6 ms |
-| Atualização da lista de 200 conversas a cada mensagem recebida | 80 ms | 10 ms |
-| Leituras do PostgreSQL atendidas pela memória | 46% | 99,7% |
-
-## Registro de atividades
-
-### Dezembro de 2026
-
-- **Status de conexão em planilha.** O Google Sheets passou a mostrar sozinho quais números estão conectados, o que antes era preenchido à mão.<br>`Node.js` `Apps Script`
-- **Fila de conversas não lidas.** A lista passou a mostrar primeiro quem está esperando resposta há mais tempo.<br>`PostgreSQL` `JavaScript`
-- **Ambiente de treinamento.** Empresa com dados fictícios para treinar a equipe sem tocar em dados reais.<br>`Node.js` `PostgreSQL`
+<p align="center"><picture><source media="(max-width: 767px)" srcset="painel/registro-dezembro-celular.svg"><img src="painel/registro-dezembro.svg" width="100%" alt="Dezembro de 2026. Status de conexão em planilha: O Google Sheets passou a mostrar sozinho quais números estão conectados, o que antes era preenchido à mão. Fila de conversas não lidas: A lista passou a mostrar primeiro quem está esperando resposta há mais tempo. Ambiente de treinamento: Empresa com dados fictícios para treinar a equipe sem tocar em dados reais."></picture></p>
 
 <details>
-<summary><b>Meses anteriores</b></summary>
+<summary><b>Ver meses anteriores</b></summary>
+<br>
 
-### Novembro de 2026
+<p align="center"><picture><source media="(max-width: 767px)" srcset="painel/registro-novembro-celular.svg"><img src="painel/registro-novembro.svg" width="100%" alt="Novembro de 2026. Monitoramento de números: Testes periódicos, recuperação automática, alertas e relatório em planilha. Avisos por cliente: Notificação do Windows e lista dos clientes que cada atendente escolhe acompanhar. Fontes de dados por empresa: Cada empresa conecta as próprias bases e define em quais telas elas são usadas."></picture></p>
 
-- **Monitoramento de números.** Testes periódicos, recuperação automática, alertas e relatório em planilha.<br>`Node.js` `Redis` `Docker`
-- **Avisos por cliente.** Notificação do Windows e lista dos clientes que cada atendente escolhe acompanhar.<br>`JavaScript` `Socket.IO`
-- **Fontes de dados por empresa.** Cada empresa conecta as próprias bases e define em quais telas elas são usadas.<br>`Node.js` `PostgreSQL`
+<p align="center"><picture><source media="(max-width: 767px)" srcset="painel/registro-outubro-celular.svg"><img src="painel/registro-outubro.svg" width="100%" alt="Outubro de 2026. Reorganização do backend: Código separado em módulos e alterações de banco controladas por migrações versionadas. Controle de acesso: Permissões por tela, com padrão por nível e exceções por pessoa."></picture></p>
 
-### Outubro de 2026
+<p align="center"><picture><source media="(max-width: 767px)" srcset="painel/registro-setembro-celular.svg"><img src="painel/registro-setembro.svg" width="100%" alt="Setembro de 2026. Atendimento por RCS: Novo canal integrado ao bate-papo, às automações e às campanhas. Desempenho do bate-papo: A lista passou a redesenhar somente a conversa que mudou. Versão para celular: Adaptação de 13 páginas para telas pequenas e uso por toque."></picture></p>
 
-- **Reorganização do backend.** Código separado em módulos e alterações de banco controladas por migrações versionadas.<br>`Node.js` `PostgreSQL`
-- **Controle de acesso.** Permissões por tela, com padrão por nível e exceções por pessoa.<br>`Express` `JWT`
-
-### Setembro de 2026
-
-- **Atendimento por RCS.** Novo canal integrado ao bate-papo, às automações e às campanhas.<br>`Node.js` `API REST`
-- **Desempenho do bate-papo.** A lista passou a redesenhar somente a conversa que mudou.<br>`JavaScript`
-- **Versão para celular.** Adaptação de 13 páginas para telas pequenas e uso por toque.<br>`CSS3` `JavaScript`
-
-### Agosto de 2026
-
-- **Revisão de segurança.** Reforço da autenticação e da validação de entradas, com proteção contra XSS, SSRF e acesso indevido a arquivos.<br>`Node.js` `Express`
-- **Redução de carga.** Corte de 92% do tráfego desnecessário entre os serviços e cache de status em tempo real.<br>`Redis` `Docker`
-- **Login único.** Acesso ao CRM a partir de outro sistema interno, com código de uso único que expira em 90 segundos.<br>`Redis` `JWT`
-- **Editor de imagens no bate-papo.** Desenho, recorte, rotação e desfoque de dados antes do envio, sem biblioteca externa.<br>`JavaScript` `Canvas`
+<p align="center"><picture><source media="(max-width: 767px)" srcset="painel/registro-agosto-celular.svg"><img src="painel/registro-agosto.svg" width="100%" alt="Agosto de 2026. Revisão de segurança: Reforço da autenticação e da validação de entradas, com proteção contra XSS, SSRF e acesso indevido a arquivos. Redução de carga: Corte de 92% do tráfego desnecessário entre os serviços e cache de status em tempo real. Login único: Acesso ao CRM a partir de outro sistema interno, com código que expira em 90 segundos. Editor de imagens no bate-papo: Desenho, recorte, rotação e desfoque de dados antes do envio, sem biblioteca externa."></picture></p>
 
 </details>
